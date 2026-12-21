@@ -1,0 +1,80 @@
+{
+  "n_rows_fetched": 1343013,
+  "n_cohort": 1336390,
+  "late_threshold_days": 18,
+  "share_late": 0.283,
+  "median_lag_days": 9.0,
+  "share_c3_before_c2": 0.099,
+  "rate_ontime_atty": 0.194,
+  "rate_late_atty": 0.368,
+  "raw_gap_atty": 0.174,
+  "adj_gap_atty": 0.105,
+  "adj_gap_atty_ci95": [
+    0.1,
+    0.111
+  ],
+  "rate_ontime_controverted": 0.025,
+  "rate_late_controverted": 0.134,
+  "raw_gap_controverted": 0.109,
+  "adj_gap_controverted": 0.078,
+  "adj_gap_controverted_ci95": [
+    0.076,
+    0.081
+  ],
+  "rate_ontime_hearing": 0.187,
+  "rate_late_hearing": 0.329,
+  "raw_gap_hearing": 0.142,
+  "adj_gap_hearing": 0.082,
+  "adj_gap_hearing_ci95": [
+    0.079,
+    0.086
+  ],
+  "rate_ontime_ime4": 0.166,
+  "rate_late_ime4": 0.264,
+  "raw_gap_ime4": 0.099,
+  "adj_gap_ime4": 0.053,
+  "adj_gap_ime4_ci95": [
+    0.048,
+    0.058
+  ],
+  "rate_ontime_lost_time": 0.261,
+  "rate_late_lost_time": 0.325,
+  "raw_gap_lost_time": 0.063,
+  "adj_gap_lost_time": 0.016,
+  "adj_gap_lost_time_ci95": [
+    0.011,
+    0.022
+  ],
+  "adj_late_claims_matched": 320627,
+  "adj_cells_used": 85150,
+  "adj_share_late_matched": 0.847,
+  "empfirst_n": 1203982,
+  "share_c3_first_ontime": 0.028,
+  "share_c3_first_late": 0.279,
+  "atty_rate_c3_first": 0.788,
+  "atty_rate_empfirst": 0.183,
+  "empfirst_rate_ontime_controverted": 0.022,
+  "empfirst_rate_late_controverted": 0.059,
+  "empfirst_adj_gap_atty": 0.0,
+  "empfirst_adj_gap_atty_ci95": [
+    -0.002,
+    0.002
+  ],
+  "empfirst_adj_gap_controverted": 0.027,
+  "empfirst_adj_gap_controverted_ci95": [
+    0.026,
+    0.028
+  ],
+  "losttime_n": 373270,
+  "losttime_adj_gap_atty": 0.123,
+  "losttime_adj_gap_atty_ci95": [
+    0.117,
+    0.128
+  ],
+  "median_days_accident_to_ancr_ontime": 212.0,
+  "median_days_accident_to_ancr_late": 297.0,
+  "share_late_nyc_district": 0.332,
+  "share_late_other_districts": 0.238,
+  "share_late_2019": 0.264,
+  "share_late_2022": 0.302
+}

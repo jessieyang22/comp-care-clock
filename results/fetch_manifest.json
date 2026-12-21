@@ -1,0 +1,395 @@
+{
+  "source": "https://data.ny.gov/d/jshw-gkgu",
+  "endpoint": "https://data.ny.gov/resource/jshw-gkgu.csv",
+  "select": [
+    "accident_date",
+    "c2_date",
+    "c3_date",
+    "assembly_date",
+    "ancr_date",
+    "controverted_date",
+    "first_hearing_date",
+    "atty_rep_ind",
+    "hearing_count",
+    "ime4_count",
+    "claim_injury_type",
+    "carrier_type",
+    "wcio_nature_of_injury_code",
+    "wcio_pob_code",
+    "industry_code",
+    "age_at_injury",
+    "district_name"
+  ],
+  "accident_years": [
+    2017,
+    2018,
+    2019,
+    2021,
+    2022
+  ],
+  "filter": "covid_19_indicator = 'N' and claim_type = 'WORKERS COMPENSATION CLAIM' and claim_injury_type != '1. CANCELLED' and c2_date is not null",
+  "fetched_utc": "2026-12-21T06:17:44Z",
+  "total_rows": 1343013,
+  "chunks": [
+    {
+      "from": "2017-01-01",
+      "to": "2017-02-01",
+      "rows": 22195,
+      "sha256": "fea7fc94d92d66a2f9ffaec0f29e9c53c88971207667517a8f5c6546c482369c"
+    },
+    {
+      "from": "2017-02-01",
+      "to": "2017-03-01",
+      "rows": 20099,
+      "sha256": "018f5cc2557ef790fc50cd0646e31cbf73c066fc2ede436719cb7a44add1c1c8"
+    },
+    {
+      "from": "2017-03-01",
+      "to": "2017-04-01",
+      "rows": 24163,
+      "sha256": "e8f2002d02205a43f3b1d7b7c2e18963acb1fa492df8ac2a07c7a1c3055aa10d"
+    },
+    {
+      "from": "2017-04-01",
+      "to": "2017-05-01",
+      "rows": 20654,
+      "sha256": "660dc0114bceb09c400dd1229ad8a6b40139277180f2c0a14917c5257b013e5e"
+    },
+    {
+      "from": "2017-05-01",
+      "to": "2017-06-01",
+      "rows": 24017,
+      "sha256": "3e40ab96f19e109ef801af4787eec9fc12b78c730a7739ad230f9251b66b5832"
+    },
+    {
+      "from": "2017-06-01",
+      "to": "2017-07-01",
+      "rows": 24248,
+      "sha256": "5d6171f99bca3af2273140e69b74095ec3d1cfe38ce02bc2b8af4a017e6e9f5c"
+    },
+    {
+      "from": "2017-07-01",
+      "to": "2017-08-01",
+      "rows": 23078,
+      "sha256": "e4f5e774dd2e78018d0302c0f8cfe2390af61f71408fc58c664cce427c78dd6a"
+    },
+    {
+      "from": "2017-08-01",
+      "to": "2017-09-01",
+      "rows": 24356,
+      "sha256": "8a61896be7916fa10121badb5c7d1b1b89832468783be97665241e001f9c714f"
+    },
+    {
+      "from": "2017-09-01",
+      "to": "2017-10-01",
+      "rows": 23501,
+      "sha256": "d59257075e325bd98e443be08e5c35b1869e24b79f9f7cf52b598b7136c6da4e"
+    },
+    {
+      "from": "2017-10-01",
+      "to": "2017-11-01",
+      "rows": 24718,
+      "sha256": "f8b26f32533de96443fed90a91766851ceb3417b719f04385eba5a6bb6b6316d"
+    },
+    {
+      "from": "2017-11-01",
+      "to": "2017-12-01",
+      "rows": 22144,
+      "sha256": "a027d92f25d6ea54009e59e6e788a952433a4ac9d3bab238bada8136bd971191"
+    },
+    {
+      "from": "2017-12-01",
+      "to": "2018-01-01",
+      "rows": 21815,
+      "sha256": "cb0a3901b27a0ecac5c47cb33dabbc443512acc02f607fc62448862d1cb23a94"
+    },
+    {
+      "from": "2018-01-01",
+      "to": "2018-02-01",
+      "rows": 25741,
+      "sha256": "284525521b0579af0514a513ea7a0e813a42eef3ba1bed0c40312e332e592fef"
+    },
+    {
+      "from": "2018-02-01",
+      "to": "2018-03-01",
+      "rows": 21814,
+      "sha256": "4b5061602da845f2f4bd51ffb51af4e693036b1698fd9869eaf0956453a935c4"
+    },
+    {
+      "from": "2018-03-01",
+      "to": "2018-04-01",
+      "rows": 23599,
+      "sha256": "fd174f045187777ecf9b33fa789d79f6bae8cdce406cb9fcf97f311a8ad6da79"
+    },
+    {
+      "from": "2018-04-01",
+      "to": "2018-05-01",
+      "rows": 22804,
+      "sha256": "9bb0773a82afe7edce8ccc779505ccc359704bb4578642c0bd95524ab34d0adf"
+    },
+    {
+      "from": "2018-05-01",
+      "to": "2018-06-01",
+      "rows": 25205,
+      "sha256": "4a9151c89eed6cf68ae55b7d8879eea2447bc0c8c67327065786ac0a8478d6bd"
+    },
+    {
+      "from": "2018-06-01",
+      "to": "2018-07-01",
+      "rows": 24484,
+      "sha256": "33a2f58b190c9aa5842f2259a2ef34a7c8893c27551ea339480f4487d0016891"
+    },
+    {
+      "from": "2018-07-01",
+      "to": "2018-08-01",
+      "rows": 24997,
+      "sha256": "f92a742e50677bd6c58e9f42b75719e55019f85c86860c7c1f4e07fd4661ddfd"
+    },
+    {
+      "from": "2018-08-01",
+      "to": "2018-09-01",
+      "rows": 25424,
+      "sha256": "710deef4acbd554a545a92315d61d5972a41030c92e5589c5fddfbe6824fbeea"
+    },
+    {
+      "from": "2018-09-01",
+      "to": "2018-10-01",
+      "rows": 24077,
+      "sha256": "ffe7d4541f330a11d2fd9fd868072986681c2aac1a81d7126f448dc11924f7c1"
+    },
+    {
+      "from": "2018-10-01",
+      "to": "2018-11-01",
+      "rows": 26119,
+      "sha256": "25904761f854e3ec0d79e4ac6ef6e416555958e549a3f7deda494ace6347bc6f"
+    },
+    {
+      "from": "2018-11-01",
+      "to": "2018-12-01",
+      "rows": 22841,
+      "sha256": "655349329a853ae0084e979cfb45e5aad0278e0958ca10e6d41a512f5fc7262e"
+    },
+    {
+      "from": "2018-12-01",
+      "to": "2019-01-01",
+      "rows": 21203,
+      "sha256": "11767021e532b8dd1d7372dfa5d2fb39ecad1a53fb7349ced8c5d99eaf6e59f4"
+    },
+    {
+      "from": "2019-01-01",
+      "to": "2019-02-01",
+      "rows": 24418,
+      "sha256": "00f28555642ca9b19f8ec1ce4761572701dc2df7d90fb5012f60447ef4a62bf4"
+    },
+    {
+      "from": "2019-02-01",
+      "to": "2019-03-01",
+      "rows": 22630,
+      "sha256": "dc56ffe48ed3920fec379bd2a10f573aa23b6b56e722adf9997e463679c5bcb1"
+    },
+    {
+      "from": "2019-03-01",
+      "to": "2019-04-01",
+      "rows": 24396,
+      "sha256": "e24fde1b82073f8c51e3b497ba0f1cb753e031b4b8a662fe186adccf1851c547"
+    },
+    {
+      "from": "2019-04-01",
+      "to": "2019-05-01",
+      "rows": 23181,
+      "sha256": "efca0423cebe5ee18e983e97749e909886a50cefcdbf6355f7411eac97422ed5"
+    },
+    {
+      "from": "2019-05-01",
+      "to": "2019-06-01",
+      "rows": 25208,
+      "sha256": "8b76711a600b845cf2b103e9a050d115d89d1ca5848ae4fe82be08ae76ce764a"
+    },
+    {
+      "from": "2019-06-01",
+      "to": "2019-07-01",
+      "rows": 24168,
+      "sha256": "c1024a4764472fcfafb408fcd95de67fb8a19b06914522017b033929659c14a5"
+    },
+    {
+      "from": "2019-07-01",
+      "to": "2019-08-01",
+      "rows": 25634,
+      "sha256": "32ad7321ddacbad0f709e963684667fda55aeb2380e5e2c593d29c1017cdc23b"
+    },
+    {
+      "from": "2019-08-01",
+      "to": "2019-09-01",
+      "rows": 24372,
+      "sha256": "75e564843ee6d878223e30b2c7f752e529164e78f7ab3f643f225af1605ad857"
+    },
+    {
+      "from": "2019-09-01",
+      "to": "2019-10-01",
+      "rows": 25050,
+      "sha256": "3206400f040a06df6017e23f34147c519ccf531b1e9caf32db881a5c03dcfb37"
+    },
+    {
+      "from": "2019-10-01",
+      "to": "2019-11-01",
+      "rows": 26548,
+      "sha256": "2e07bf92bcbfc8075eac673b4190a0a4f0a83e410a67827196831af063f53ab2"
+    },
+    {
+      "from": "2019-11-01",
+      "to": "2019-12-01",
+      "rows": 22671,
+      "sha256": "e52aea44a0ecaf8184e02b4923658011565e172c1d03a2eaafe8ed1c9fffb272"
+    },
+    {
+      "from": "2019-12-01",
+      "to": "2020-01-01",
+      "rows": 22863,
+      "sha256": "e9e3bffc3cfa6d7caeb5c7193556b7b9512634fa6ab5da512958212b2be4e429"
+    },
+    {
+      "from": "2021-01-01",
+      "to": "2021-02-01",
+      "rows": 16061,
+      "sha256": "63337903b0234ae45c41ac8f83a3a4ffcdd63195aaf9d991d0194ca5f4262c35"
+    },
+    {
+      "from": "2021-02-01",
+      "to": "2021-03-01",
+      "rows": 19150,
+      "sha256": "bb2f7ef5f8b78b2855862ba3a6efc8420d7bdf492c840b94771e90669ebeab12"
+    },
+    {
+      "from": "2021-03-01",
+      "to": "2021-04-01",
+      "rows": 18755,
+      "sha256": "9fc24df77fb88f85bbce112bb83ddaa180864b9c8069a021952a6f200123d619"
+    },
+    {
+      "from": "2021-04-01",
+      "to": "2021-05-01",
+      "rows": 18805,
+      "sha256": "9c80a40d54e952ceb2f9c557f540b18560a55ad31870c72af55caec5063b25b2"
+    },
+    {
+      "from": "2021-05-01",
+      "to": "2021-06-01",
+      "rows": 19404,
+      "sha256": "371abdf18c159b7d4d9b3c011aa474a9cf691233f2f078cdfd8d48e7bd604682"
+    },
+    {
+      "from": "2021-06-01",
+      "to": "2021-07-01",
+      "rows": 21633,
+      "sha256": "71f90bd9cb61b68267a420129c5c53eee6c2c60793ac47271c4ab4d4e104ced4"
+    },
+    {
+      "from": "2021-07-01",
+      "to": "2021-08-01",
+      "rows": 20730,
+      "sha256": "38ce80c61c50492c10eb562fca7a1690268c87c106ff42d6f171ca37d6b6a5d7"
+    },
+    {
+      "from": "2021-08-01",
+      "to": "2021-09-01",
+      "rows": 20694,
+      "sha256": "90b8c6d5579696d2cfc49b634fb33c97d6a93fbc872d5e008cd1fbbebf371a34"
+    },
+    {
+      "from": "2021-09-01",
+      "to": "2021-10-01",
+      "rows": 20746,
+      "sha256": "6104f54fca8ae1c2f5542fd98dd78608d1e23660020fe0a2ed814db4c86f346f"
+    },
+    {
+      "from": "2021-10-01",
+      "to": "2021-11-01",
+      "rows": 21398,
+      "sha256": "dcbb21c5c99eb9315bc1fb6ac6676289b96985d6250a6c9e7fc2fadb6c96151b"
+    },
+    {
+      "from": "2021-11-01",
+      "to": "2021-12-01",
+      "rows": 19142,
+      "sha256": "32e7db5bf9eb09542041a1a78fb83ef0a4f7ab54c8f46fc8d0441cfe21143938"
+    },
+    {
+      "from": "2021-12-01",
+      "to": "2022-01-01",
+      "rows": 17994,
+      "sha256": "f34fbd5b71ed587fc27b9373c9420c1dffdcd5410bfd89483c82caf5658a1560"
+    },
+    {
+      "from": "2022-01-01",
+      "to": "2022-02-01",
+      "rows": 19683,
+      "sha256": "1dcfbb63dd2db1c07862dc846ccee14b21947afc72000a016b4c3fcca9658606"
+    },
+    {
+      "from": "2022-02-01",
+      "to": "2022-03-01",
+      "rows": 20627,
+      "sha256": "3663ab437400e7fcde5e041b1c3865cc0c595f44e5b4853455cf7bda49009315"
+    },
+    {
+      "from": "2022-03-01",
+      "to": "2022-04-01",
+      "rows": 22163,
+      "sha256": "813f1def928836585c9718508adc449b3e685a5b3ad311010dc91ce5153fe3ac"
+    },
+    {
+      "from": "2022-04-01",
+      "to": "2022-05-01",
+      "rows": 19803,
+      "sha256": "dea07b80abbe95efe5f3cb42e633f9ac19416b78d96d5d6b2e82309ce1ea8252"
+    },
+    {
+      "from": "2022-05-01",
+      "to": "2022-06-01",
+      "rows": 21787,
+      "sha256": "e45eb8a24d00ef0d971ebbc2083cf1b7f3b9ca8ba19af7108188c916003a1b82"
+    },
+    {
+      "from": "2022-06-01",
+      "to": "2022-07-01",
+      "rows": 22476,
+      "sha256": "b8ab63fe69064cb6188e68121f10cc914e26387ce8dcf3eb61ad4665a6326649"
+    },
+    {
+      "from": "2022-07-01",
+      "to": "2022-08-01",
+      "rows": 21554,
+      "sha256": "42455b2e01bb69a6d86af53366f027d7b0ed3f4ca280276ae49ebf03320a8bb9"
+    },
+    {
+      "from": "2022-08-01",
+      "to": "2022-09-01",
+      "rows": 22457,
+      "sha256": "00e44c63317bae7d8b3191b1acdca5bbbf9a7a7155a6e189c347626580eb2e01"
+    },
+    {
+      "from": "2022-09-01",
+      "to": "2022-10-01",
+      "rows": 21781,
+      "sha256": "9480d9f0111981783dbaf151f1748b4ae2ab51868cad4924cdd1ee560f0ab325"
+    },
+    {
+      "from": "2022-10-01",
+      "to": "2022-11-01",
+      "rows": 22202,
+      "sha256": "f47a7a11812bfa22df3d5fe4d0632aad423747430e53da11dfb4b68d1752f815"
+    },
+    {
+      "from": "2022-11-01",
+      "to": "2022-12-01",
+      "rows": 20291,
+      "sha256": "b80df6de732fccb2c9a9040b20b1102b5d43a40824067f998fbddbdd30bb6060"
+    },
+    {
+      "from": "2022-12-01",
+      "to": "2023-01-01",
+      "rows": 19242,
+      "sha256": "b6a74903060f2c16d4238c9cbbe97f2bc45b8426d5750c05a3abfe7252bb2fe4"
+    }
+  ]
+}
